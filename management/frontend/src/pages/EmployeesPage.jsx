@@ -5,26 +5,32 @@ import EmployeesTable from '../components/Employees/EmployeesTable';
 import { fetchEmployees, searchEmployees, sortEmployees } from "../services/employeesService";
 
 function EmployeesPage() {
+  const { id_employee } =useParams();
   const [employees, setEmployees] = useState([]);
+  const [documents, setDocuments] =useState([]);
+  const [documentsLoading, setDocumentsLoading] =useState(true);
+  const [documentsError, setDocumentsError] =useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [searchValue, setSearchValue] = useState("");
   const [sortOrder, setSortOrder] = useState("asc");
-
+  
   useEffect(() => {
     async function loadEmployees() {
       try {
-        const data = await fetchEmployees();
-        setEmployees(data);
+        setLoading(true);
+        setError("");
+        constdata=awaitfetchEmployeeById(id_employee);
+        setEmployee(data);
       } catch (err) {
         setError(err.message);
       } finally {
         setLoading(false);
       }
     }
+    loadEmployee();
 
-    loadEmployees();
-  }, []);
+  }, [id_employee]);
 
   // Функцию поиска:
   async function handleSearch(event) {
