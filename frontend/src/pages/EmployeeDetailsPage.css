@@ -1,0 +1,102 @@
+/* Основной контейнер страницы */
+*{
+    font-family: Arial Black;
+}
+
+.details_page {
+  padding: 24px 32px;
+  background-color: #f9f5f0;
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #362e27;
+}
+
+/* Кнопка "Вернуться назад" */
+.details_back_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #f3ece2;
+  color: #4a3f35;
+  text-decoration: none;
+  border: 1px solid #e2d7c8;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 24px;
+  transition: background-color 0.2s;
+}
+
+.details_back_btn:hover {
+  background-color: #e8decb;
+}
+
+/* Белая карточка с информацией */
+.details_card {
+  background-color: #ffffff;
+  border: 1px solid #e5dcd0;
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 2px 6px rgba(54, 46, 39, 0.03);
+  margin-bottom: 24px;
+}
+
+/* Заголовок ФИО */
+.details_title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2b241d;
+  margin: 0 0 24px 0;
+}
+
+/* Подзаголовки разделов (ЛИЧНАЯ ИНФОРМАЦИЯ и т.д.) */
+.details_section_title {
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase; /* отображение в верхнем регистре */
+  color: #4a3f35;
+  margin: 24px 0 12px 0;
+  text-align: left;
+}
+
+/* Строки с данными */
+.details_row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #362e27;
+  margin: 8px 0;
+}
+
+.details_label {
+  color: #6e6257;
+}
+
+/* Кнопка "Редактировать" на всю ширину */
+.details_edit_btn {
+  width: 100%;
+  padding: 14px 20px;
+  background-color: #937352;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+}
+
+.details_edit_btn:hover {
+  background-color: #7d6043;
+}
+
+.details_icon{
+    width: 18px;
+    height: 18px;
+}

@@ -1,0 +1,58 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f9f5f0;
+  color: #362e27;
+}
+
+.container h1 {
+  margin: 0 0 24px 0;
+}
+
+.container form,
+.sort_container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.container input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #e5dcd0;
+  border-radius: 6px;
+}
+
+.container button {
+  padding: 8px 14px;
+  background-color: #f3ece2;
+  border: 1px solid #e5dcd0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.container table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.container th {
+  background-color: #937352;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+}
+
+.container td {
+  padding: 12px;
+  border-bottom: 1px solid #e5dcd0;
+}
+
+.container tr:hover {
+  background-color: #f3ece2;
+}
+
+
